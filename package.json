@@ -1,6 +1,6 @@
 {
   "name": "@streetwriters/showdown",
-  "version": "3.0.9-alpha",
+  "version": "3.0.10-alpha",
   "description": "A Markdown to HTML converter written in Javascript",
   "author": "Estevão Santos",
   "homepage": "http://showdownjs.com/",
