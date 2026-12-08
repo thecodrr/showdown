@@ -419,7 +419,7 @@ showdown.Converter = function (converterOptions) {
         const isCode = pres[i].childElementCount === 1 && pres[i].firstElementChild.tagName.toLowerCase() === 'code';
         const codeElement = isCode ? pres[i].firstElementChild : pres[i];
 
-        var content = codeElement.innerHTML.replace(/<br>|<br\/>/gm, '\n').trim(),
+        var content = codeElement.innerHTML.replace(/<br>|<br\/>/gm, '\n').replace(/^(?:[ \t]*\n)+|\s+$/g, ''),
             language = codeElement.getAttribute('data-language') || '';
 
         // if data-language attribute is not defined, then we look for class language-*
